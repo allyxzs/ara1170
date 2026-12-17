@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Accessibility checklist score by category">
+<rect width="880" height="460" fill="#1a100b"/>
+<text x="40" y="48" font-family="monospace" font-size="24" font-weight="700" fill="#ffe9dc">ARA 1170 — Score by category (%)</text>
+<text x="40" y="116" font-family="monospace" font-size="16" fill="#f0c4a8">mobility</text>
+<rect x="190" y="92" width="560" height="34" rx="17" fill="#3a2418"/>
+<rect x="190" y="92" width="466.5" height="34" rx="17" fill="#e08a5a"/>
+<text x="766" y="116" font-family="monospace" font-size="18" font-weight="700" fill="#ffe9dc">83.3</text>
+<text x="40" y="184" font-family="monospace" font-size="16" fill="#f0c4a8">transfers</text>
+<rect x="190" y="160" width="560" height="34" rx="17" fill="#3a2418"/>
+<rect x="190" y="160" width="240.2" height="34" rx="17" fill="#e08a5a"/>
+<text x="766" y="184" font-family="monospace" font-size="18" font-weight="700" fill="#ffe9dc">42.9</text>
+<text x="40" y="252" font-family="monospace" font-size="16" fill="#f0c4a8">reach</text>
+<rect x="190" y="228" width="560" height="34" rx="17" fill="#3a2418"/>
+<rect x="190" y="228" width="420.0" height="34" rx="17" fill="#e08a5a"/>
+<text x="766" y="252" font-family="monospace" font-size="18" font-weight="700" fill="#ffe9dc">75.0</text>
+<text x="40" y="320" font-family="monospace" font-size="16" fill="#f0c4a8">breaks</text>
+<rect x="190" y="296" width="560" height="34" rx="17" fill="#3a2418"/>
+<rect x="190" y="296" width="280.0" height="34" rx="17" fill="#e08a5a"/>
+<text x="766" y="320" font-family="monospace" font-size="18" font-weight="700" fill="#ffe9dc">50.0</text>
+<text x="40" y="388" font-family="monospace" font-size="16" fill="#f0c4a8">equipment</text>
+<rect x="190" y="364" width="560" height="34" rx="17" fill="#3a2418"/>
+<rect x="190" y="364" width="280.0" height="34" rx="17" fill="#e08a5a"/>
+<text x="766" y="388" font-family="monospace" font-size="18" font-weight="700" fill="#ffe9dc">50.0</text>
+<text x="40" y="438" font-family="monospace" font-size="16" fill="#ffb38a">overall 59.6 · 6/13 ok · 7 priorities</text>
+</svg>
