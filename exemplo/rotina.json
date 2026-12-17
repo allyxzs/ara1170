@@ -1,0 +1,98 @@
+{
+  "items": [
+    {
+      "id": "clear_path",
+      "name": "Clear main route",
+      "category": "mobility",
+      "status": "ok",
+      "weight": 3
+    },
+    {
+      "id": "doorway",
+      "name": "Doorway clear width",
+      "category": "mobility",
+      "status": "attention",
+      "weight": 2
+    },
+    {
+      "id": "night_light",
+      "name": "Night lighting on route",
+      "category": "mobility",
+      "status": "ok",
+      "weight": 1
+    },
+    {
+      "id": "grab_bars",
+      "name": "Grab bars checked",
+      "category": "transfers",
+      "status": "missing",
+      "weight": 3
+    },
+    {
+      "id": "chair_height",
+      "name": "Chair height for transfers",
+      "category": "transfers",
+      "status": "attention",
+      "weight": 2
+    },
+    {
+      "id": "transfer_aid",
+      "name": "Transfer aid within reach",
+      "category": "transfers",
+      "status": "ok",
+      "weight": 2
+    },
+    {
+      "id": "daily_reach",
+      "name": "Daily items in reach zone",
+      "category": "reach",
+      "status": "ok",
+      "weight": 2
+    },
+    {
+      "id": "kitchen_reach",
+      "name": "Kitchen items in reach zone",
+      "category": "reach",
+      "status": "attention",
+      "weight": 2
+    },
+    {
+      "id": "break_timer",
+      "name": "Break timer set",
+      "category": "breaks",
+      "status": "ok",
+      "weight": 2
+    },
+    {
+      "id": "posture_change",
+      "name": "Posture-change pauses planned",
+      "category": "breaks",
+      "status": "missing",
+      "weight": 2
+    },
+    {
+      "id": "aid_check",
+      "name": "Mobility aid inspected",
+      "category": "equipment",
+      "status": "attention",
+      "weight": 3
+    },
+    {
+      "id": "charger",
+      "name": "Charger and cables tidy",
+      "category": "equipment",
+      "status": "ok",
+      "weight": 1
+    },
+    {
+      "id": "spares",
+      "name": "Spare parts and tools handy",
+      "category": "equipment",
+      "status": "missing",
+      "weight": 1
+    }
+  ],
+  "work_minutes": 360,
+  "break_every_min": 45,
+  "break_minutes": 5
+}
